@@ -7,7 +7,7 @@
 
 <br/>
 
-<a href="https://heshanmadhuwantha.github.io/Madhuwantha-portfolio/#about">
+<a href="https://heshanmadhuwantha.github.io/heshan-portfolio/">
 <img src="https://img.shields.io/badge/Portfolio-006EFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
 <a href="https://www.linkedin.com/in/heshanmadhuwantha/">
@@ -141,7 +141,7 @@ A modern personal portfolio showcasing my professional identity, skills, project
 
 Designed with a futuristic visual direction and interactive web elements.
 
-**🌐 Live Website:** [Visit My Portfolio](https://heshanmadhuwantha.github.io/Madhuwantha-portfolio/#about)
+**🌐 Live Website:** [Visit My Portfolio](https://heshanmadhuwantha.github.io/heshan-portfolio/)
 
 `React` `TypeScript` `Tailwind CSS` `Frontend Development`
 
@@ -172,7 +172,7 @@ Designed with a futuristic visual direction and interactive web elements.
 <img src="https://img.shields.io/badge/GitHub-Explore_My_Code-0B1630?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
-<a href="https://heshanmadhuwantha.github.io/Madhuwantha-portfolio/#about">
+<a href="https://heshanmadhuwantha.github.io/heshan-portfolio/">
 <img src="https://img.shields.io/badge/Portfolio-Explore_My_Work-006EFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
 
@@ -303,7 +303,7 @@ Designed with a futuristic visual direction and interactive web elements.
 <img src="https://img.shields.io/badge/GitHub-Follow-0B1630?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
-<a href="https://heshanmadhuwantha.github.io/Madhuwantha-portfolio/#about">
+<a href="https://heshanmadhuwantha.github.io/heshan-portfolio/">
 <img src="https://img.shields.io/badge/Portfolio-Visit-006EFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
 
